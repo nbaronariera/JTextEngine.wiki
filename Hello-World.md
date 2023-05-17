@@ -8,7 +8,7 @@ import Engine.Menu;
 
 public class StartMenu extends Menu {
     @override
-    public String Frame() {return "This is a menu";}
+    public String Frame() {return "Hello World";}
 }
 ```
 
