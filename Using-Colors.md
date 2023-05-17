@@ -16,4 +16,4 @@ Colors.Red.colorize("This doesn't have color");
 
 
 
-I leave here a link to the page with the colors and effects available
+I leave here a link to the page with the [Colors](https://github.com/Luubstar/JTextEngine/wiki/Colors-List) and effects available 
