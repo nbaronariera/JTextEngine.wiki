@@ -16,6 +16,6 @@
 
 # Lists
 
-### [Colors]
+### [Colors](https://github.com/Luubstar/JTextEngine/wiki/Colors-List)
 
-### [KeyTypes]
+### [KeyTypes](https://github.com/Luubstar/JTextEngine/wiki/KeyTypes)
