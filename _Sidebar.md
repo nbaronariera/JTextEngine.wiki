@@ -7,3 +7,15 @@
 ### [Debbuging](https://github.com/Luubstar/JTextEngine/wiki/Debugging)
 
 ### [Using Colors](https://github.com/Luubstar/JTextEngine/wiki/Using-Colors)
+
+### [Using Sound](https://github.com/Luubstar/JTextEngine/wiki/Using-sound)
+
+### [Detecting input](https://github.com/Luubstar/JTextEngine/wiki/Detecting-input)
+
+### [Networking](https://github.com/Luubstar/JTextEngine/wiki/Networking)
+
+# Lists
+
+### [Colors]
+
+### [KeyTypes]
