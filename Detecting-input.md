@@ -6,4 +6,4 @@ Keyboard.Clear() //We must clear the keyboard after our checks
 ```
 We can get a KeyType with a string using Keyboard.KeyTypeByString(string)
 
-List of all keytipes 
+[List of all keytipes](https://github.com/Luubstar/JTextEngine/wiki/KeyTypes) 
