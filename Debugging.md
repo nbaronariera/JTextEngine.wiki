@@ -8,7 +8,7 @@ Maybe it's not the top priority, but hunting bugs is important and knowing what 
 
 The fps system is self explanatory, but we will dive into the previous ones in depth.
 
-##Debug System
+## Debug System
 
 The debug system consists of the Debug class. The main functions that we can use are:
 -> Log, LogOK, LogMessage, LogWarning and LogError: These functions write a text to the debug console, with various colors and symbols
@@ -28,7 +28,7 @@ public class Debugging{
 }
 ```
 
-##Profiler
+## Profiler
 
 The profiler is a somewhat more complex system, but it allows us to measure the time our code consumes. If you want to use the preset system, you just have to start at the beginning.
 
