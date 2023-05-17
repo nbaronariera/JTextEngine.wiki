@@ -1,0 +1,1 @@
+Welcome to the JTextEngine wiki!. Here we will explain how to program using this library. If there is any doubt, create a Github Issue, or write to my discord (Luubstar#3704)
