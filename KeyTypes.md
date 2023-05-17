@@ -1,4 +1,4 @@
-*     Character,
+* Character,
 *     Escape,
 *     Backspace,
 *     ArrowLeft,
