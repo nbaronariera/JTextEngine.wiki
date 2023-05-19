@@ -6,3 +6,5 @@ Sound s = new Sound("quest.wav");
 SoundEngine.play(s);
 ```
 
+The sound system has two important volume variables, the default volume, and the general volume. The default volume is the volume that all new sounds initially have when they are created. Master volume, on the other hand, goes from 1 to 0 and all volume values are multiplied by that value, creating a global volume control (Volume values must be updated if master volume is updated)
+
