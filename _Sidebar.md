@@ -14,6 +14,8 @@
 
 ### [Networking](https://github.com/Luubstar/JTextEngine/wiki/Networking)
 
+### [Using maps](https://github.com/Luubstar/JTextEngine/wiki/Maps)
+
 # Lists
 
 ### [Colors](https://github.com/Luubstar/JTextEngine/wiki/Colors-List)
