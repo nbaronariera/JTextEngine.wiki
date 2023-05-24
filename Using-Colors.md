@@ -14,6 +14,8 @@ Colors.Red.colorize("This doesn't have color");
 
 ```
 
+Now, you can create custom colors using RGB, with the function CreateTextColor and CreateBackgroundColor, but it is not supported by all terminal emulators
+
 
 
 I leave here a link to the page with the [Colors](https://github.com/Luubstar/JTextEngine/wiki/Colors-List) and effects available 
